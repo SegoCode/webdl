@@ -17,4 +17,4 @@ RUN apk add --no-cache ffmpeg python3 && \
 WORKDIR /app
 RUN mkdir downloads
 COPY --from=build /app/target/webdl.jar /app/webdl.jar
-ENTRYPOINT ["java", "-jar", "/app/webdl.jar"]
+ENTRYPOINT ["sh", "-c", "yt-dlp -U || echo 'Warning: yt-dlp update failed, using existing version' >&2; exec java -jar /app/webdl.jar \"$@\"", "--"]
