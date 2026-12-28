@@ -23,7 +23,7 @@ Telegram bot in Java for downloading social media videos using [yt-dlp](https://
 
 - Non-blocking message queue processing with virtual threads
 
-- Dynamic interaction with Telegram messages (send and delete)
+- Dynamic interaction with Telegram messages
 
 - Automatic retry on download failures
 
