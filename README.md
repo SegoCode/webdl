@@ -1,4 +1,4 @@
-<h1 align="center"><img width="250" height="150" src="https://github.com/SegoCode/webdl/blob/develop/media/logo.png"></h1>
+# webdl
 
 <h3 align="center"><img src="media/demo2.gif"></h3>
 
@@ -12,7 +12,8 @@
 [![Top language](https://img.shields.io/github/languages/top/SegoCode/webdl?style=flat-square)](https://github.com/SegoCode/webdl)
 [![Repository size](https://img.shields.io/github/repo-size/SegoCode/webdl?style=flat-square&label=repo%20size)](https://github.com/SegoCode/webdl)
 [![Commit activity per year](https://img.shields.io/github/commit-activity/y/SegoCode/webdl?style=flat-square&label=commits)](https://github.com/SegoCode/webdl/graphs/commit-activity)
-[![Licencia: PolyForm Noncommercial + GNU AGPL-3.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%20%2B%20GNU%20AGPL--3.0-blue?style=flat-square)](https://github.com/SegoCode/webdl/blob/main/LICENSE)
+[![AI: Lightly Assisted](https://img.shields.io/badge/AI-Lightly%20Assisted-007ec6?style=flat-square)](https://github.com/SegoCode/webdl)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue?style=flat-square)](https://github.com/SegoCode/webdl/blob/main/LICENSE)
 [![Bitcoin BTC](https://img.shields.io/badge/buy_me_a_coffee-BTC-F7931A?style=flat-square&logo=bitcoin&logoColor=white)](https://github.com/SegoCode/SegoCode/discussions/2)
 
 
